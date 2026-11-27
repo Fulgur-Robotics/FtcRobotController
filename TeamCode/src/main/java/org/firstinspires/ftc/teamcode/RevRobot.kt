@@ -13,7 +13,7 @@ class RevRobot(val hardwareMap: HardwareMap, val gamepad: Gamepad) {
     val motorRight = hardwareMap.get(DcMotor::class.java, "R").apply {
         direction = DcMotorSimple.Direction.FORWARD
     }
-    val ramasseur = hardwareMap.get(DcMotor::class.java, "R")
+    val ramasseur = hardwareMap.get(DcMotor::class.java, "Ram")
     val pusher = hardwareMap.get(Servo::class.java, "P")
     fun rightStickX() : Double {
         return gamepad.right_stick_x.toDouble()
