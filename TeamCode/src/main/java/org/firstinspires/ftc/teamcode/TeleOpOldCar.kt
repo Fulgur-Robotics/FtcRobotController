@@ -25,6 +25,23 @@ class TeleOpOldCar : LinearOpMode() {
             if (revRobot.gamepad.y) {
                 revRobot.togglePusher()
             }
+            if (revRobot.circlePressed()) {
+                revRobot.togglePusher()
+            }
+            if (revRobot.rightTrigger()) {
+                revRobot.setLauncher(1.toDouble())
+            } else if (revRobot.rightBumper()) {
+                revRobot.setLauncher((-1).toDouble())
+            } else {
+                revRobot.setLauncher(0.toDouble())
+            }
+            if (revRobot.dPadUp()) {
+                revRobot.gesActivate()
+            } else if (revRobot.dPadDown()) {
+                revRobot.gesInverse()
+            } else {
+                revRobot.gesStop()
+            }
         }
     }
 }
