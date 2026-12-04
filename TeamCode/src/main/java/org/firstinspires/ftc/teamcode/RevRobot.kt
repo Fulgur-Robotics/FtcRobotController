@@ -45,7 +45,7 @@ class RevRobot(val hardwareMap: HardwareMap, val gamepad: Gamepad) {
         return gamepad.right_bumper
     }
     fun togglePusher() {
-        pusher.position = if (pusher.position > 0.5) 0.2 else 0.7
+        pusher.position = if (pusher.position > 0.5) 0.17 else 0.7
     }
     fun startRamasseur() {
         ramasseur.power = 1.toDouble()
