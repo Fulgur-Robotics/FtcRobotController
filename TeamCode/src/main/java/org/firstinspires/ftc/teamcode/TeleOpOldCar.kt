@@ -22,9 +22,7 @@ class TeleOpOldCar : LinearOpMode() {
             } else {
                 revRobot.stopRamasseur()
             }
-            if (revRobot.gamepad.y) {
-                revRobot.togglePusher()
-            }
+
             if (revRobot.circlePressed()) {
                 revRobot.togglePusher()
             }
